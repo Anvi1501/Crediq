@@ -1,105 +1,34 @@
 # CREDIQ – Credit Risk Analyzer
 
-**An intelligent, machine learning-powered credit risk assessment platform.**
+An end-to-end credit risk analysis platform using machine learning, explainable AI (SHAP), and portfolio analytics to assess borrower default risk.
 
-CREDIQ is an end-to-end credit risk analysis project designed to evaluate borrower default risk using machine learning, credit scoring techniques and explainable AI.
+> **Disclaimer:** CREDIQ V1 is an educational and portfolio-oriented prototype built to demonstrate end-to-end ML product development. It is **not** a validated production lending or underwriting system.
 
-The platform aims to help analyze individual loan applicants and understand risk patterns across larger borrower portfolios.
+## Objectives
+- Predict borrower **Probability of Default (PD)** using interpretable and tree-based ML models.
+- Convert PD into standardized **credit risk scores** and **risk tiers**.
+- Provide transparent, **SHAP-based explainability** for individual loan decisions.
+- Deliver **portfolio-level risk analytics** and bulk CSV scoring via an interactive dashboard.
 
-## Project Objectives
+## Planned V1 Features
+- Exploratory Data Analysis (EDA), data cleaning, and preprocessing
+- Feature engineering with Weight of Evidence (WOE) and Information Value (IV)
+- Modeling: Logistic Regression, Random Forest, and XGBoost
+- PD calculation, credit scoring, and risk categorization
+- SHAP explainability for individual predictions
+- Individual applicant assessment & bulk CSV prediction
+- Portfolio risk analytics and downloadable reports
+- Interactive Streamlit dashboard, basic testing, and deployment
 
-- Predict the Probability of Default (PD) for borrowers.
-- Develop a credit risk scoring mechanism.
-- Classify applicants into meaningful risk categories.
-- Explain model predictions using Explainable AI.
-- Analyze credit risk across borrower portfolios.
-- Present actionable insights through an interactive dashboard.
-
-## Planned Features
-
-- Exploratory Data Analysis and data preprocessing.
-- Feature engineering, Weight of Evidence (WOE) and Information Value (IV).
-- Machine learning models for credit default prediction.
-- Model evaluation and comparison.
-- Probability of Default estimation.
-- Credit risk scoring and categorization.
-- SHAP-based model explainability.
-- Individual applicant assessment.
-- Bulk borrower and portfolio analysis.
-- Interactive Streamlit dashboard.
-- Downloadable risk assessment reports.
-
-*Features are under development and will be updated as they are implemented.*
-
-## Technology Stack
-
-| Category | Technologies |
-|---|---|
-| Programming | Python |
-| Data Analysis | Pandas, NumPy |
-| Visualization | Matplotlib, Seaborn, Plotly |
-| Machine Learning | Scikit-learn, XGBoost |
-| Explainable AI | SHAP |
-| Application | Streamlit |
-| Development | Jupyter Notebook, VS Code |
-| Version Control | Git, GitHub |
-
-## Project Architecture
-
-The planned architecture follows a modular approach:
-
-```text
-CREDIQ/
-│
-├── data/
-├── notebooks/
-├── backend/
-├── frontend/
-├── models/
-├── tests/
-├── reports/
-├── config/
-│
-├── README.md
-├── requirements.txt
-├── .gitignore
-└── LICENSE
-```
-
-## Development Roadmap
-
-1. Project setup and data understanding.
-2. Exploratory Data Analysis.
-3. Data preprocessing.
-4. Feature engineering and credit scoring techniques.
-5. Machine learning model development.
-6. Model evaluation and validation.
-7. Credit risk scoring engine.
-8. Explainable AI integration.
-9. Backend and frontend integration.
-10. Portfolio analytics and reporting.
-11. Testing and deployment.
-
-## Getting Started
-
-Installation and execution instructions will be added as the application components are implemented.
+## Tech Stack
+- **Language:** Python
+- **Data & Visualization:** Pandas, NumPy, Matplotlib, Seaborn, Plotly
+- **Machine Learning & XAI:** Scikit-learn, XGBoost, SHAP
+- **Application:** Streamlit
+- **Version Control:** Git & GitHub
 
 ## Project Status
-
-**Currently under active development.**
-
-CREDIQ is being developed collaboratively as a machine learning and software engineering project.
-
-## Disclaimer
-
-CREDIQ is an educational and portfolio-oriented prototype. Its predictions and recommendations are not intended to replace professional credit underwriting, regulatory validation or institutional lending decisions.
+🚧 **In Progress** — Day 1: Repository setup & architecture (15-day V1 sprint).
 
 ## License
-
-This project is licensed under the MIT License. See the `LICENSE` file for details.
-# Streamlit secrets
-.streamlit/secrets.toml
-
-# OS files
-.DS_Store
-Thumbs.db
+This project is licensed under the MIT License — see the [LICENSE](LICENSE) file for details.

@@ -221,3 +221,36 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+# --- CREDIQ Project-Specific Exclusions ---
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables & secrets
+.env
+.streamlit/secrets.toml
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Datasets (keep folder structure, ignore data files)
+data/raw/*
+data/processed/*
+data/external/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!data/external/.gitkeep
+
+# Trained model artifacts
+models/*.pkl
+models/*.joblib
+models/*.json
+models/*.ubj
+
+# Logs & generated reports
+*.log
+logs/
+reports/*.pdf
+reports/*.csv
